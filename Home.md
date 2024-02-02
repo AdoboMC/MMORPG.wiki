@@ -1,12 +1,37 @@
-# Welcome to the AdoboMC - MMORPG wiki!
+# Welcome to the AdoboMC - MMORPG Wiki!
 
-### AdoboMC is a new Minecraft MMORPG server, we use high quality premium plugins and high quality custom models and good animated classes and skills.
+AdoboMC is a cutting-edge Minecraft MMORPG server featuring high-quality premium plugins, custom models, captivating animated classes, and thrilling skill mechanics.
 
-We also have custom kill effects mechanics where as when you kill a player it has animation effects.
+## Getting Started
 
+Explore the essential aspects of AdoboMC:
 
-**TO GET STARTED**
-
-Simply Navigate to this pages;
 * [Ranks Commands](https://github.com/AdoboMC/MMORPG/wiki/Ranks-Commands)
-* test
+* [Test](https://github.com/AdoboMC/MMORPG/wiki/)
+
+## Gameplay Features
+
+Discover the exciting features that make AdoboMC a unique MMORPG experience:
+
+* Custom Classes
+* Kill Effects Mechanics
+
+## Server Commands
+
+Navigate through the server commands to enhance your gaming experience:
+
+* [Player Commands](https://github.com/AdoboMC/MMORPG/wiki/Ranks-Commands)
+
+## Server Economy
+
+Learn about the in-game economy system and market features:
+
+* [Marketplace](https://github.com/)
+* [Currency and Tokens](https://github.com)
+
+## Support and Community
+
+Connect with the AdoboMC community and seek assistance:
+
+* [Support](https://github.com/AdoboMC)
+* [Community Guidelines](https://github.com)
