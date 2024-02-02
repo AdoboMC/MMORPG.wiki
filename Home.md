@@ -8,5 +8,5 @@ We also have custom kill effects mechanics where as when you kill a player it ha
 **TO GET STARTED**
 
 Simply Navigate to this pages;
-* [Ranks Commands](https://github.com/AdoboMC/Ranks-Commands)
+* [Ranks Commands](https://github.com/AdoboMC/MMORPG/wiki/Ranks-Commands)
 * test
