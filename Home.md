@@ -33,5 +33,5 @@ Learn about the in-game economy system and market features:
 
 Connect with the AdoboMC community and seek assistance:
 
-* [Support](https://github.com/AdoboMC)(https://github.com/AdoboMC/MMORPG/wiki#server-commands)
+* [Support](https://discord.com/channels/1127488485482303538/1130188535740235838)
 * [Community Guidelines](https://github.com)
