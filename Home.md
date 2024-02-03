@@ -6,7 +6,10 @@ AdoboMC is a cutting-edge Minecraft MMORPG server featuring high-quality premium
 
 Explore the essential aspects of AdoboMC:
 
-* [Player Commands](https://github.com/AdoboMC/MMORPG/wiki#server-commands)
+* [Gameplay Features]()
+* [Server Commands](https://github.com/AdoboMC/MMORPG/wiki#server-commands)
+* [Server Economy]()
+* [Support and Community]()
 * [Test](https://github.com/AdoboMC/MMORPG/wiki/)
 
 ## Gameplay Features
