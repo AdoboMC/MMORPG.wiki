@@ -27,7 +27,7 @@ Navigate through the server commands to enhance your gaming experience:
 Learn about the in-game economy system and market features:
 
 * [Marketplace](https://github.com/)
-* [Currency and Tokens](https://github.com)
+* [Currency and Tokens](https://github.com/AdoboMC/MMORPG/wiki/Currency-and-Tokens)
 
 ## Support and Community
 
