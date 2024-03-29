@@ -37,6 +37,6 @@ Manage your tokens with the following commands:
 
 - `/tokens balance`: Check your token balance.
 - `/tokens send {player} {amount}`: Send tokens to other players.
-- Visit the TOKENS SHOP in the crates area to explore available items.
+- Visit the **TOKENS SHOP** in the crates area to explore available items.
 
 Join AdoboMC and immerse yourself in a world where currency and tokens unlock endless possibilities. Adventure awaits!
