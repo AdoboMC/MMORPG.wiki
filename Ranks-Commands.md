@@ -12,9 +12,9 @@ Commands | Descriptions
 -|-
 /achivements | Open server player achievements lists
 /audio | Open server third party audio [listen server music in-game]
-/botduel | Duels with bot [only works in 1v1 world]
+~/botduel~ | Duels with bot [only works in 1v1 world]
 /codex | To view your server discoveries achievements
-/duel | Duel a player in the server [only works in 1v1 world]
+~/duel~ | Duel a player in the server [only works in 1v1 world]
 /lay | Lay on a Block
 /marketplace | Sell your own items in marketplace while being afk
 /mcmmo | Classic MCMMO commands
@@ -23,8 +23,8 @@ Commands | Descriptions
 /pmoney take | Convert balance to papermoney/adobomoney/adobocash
 /pvpmode | Toggle [**ON/OFF**] pvp
 /quests | Open quests inventory
-/ranked | Play ranked in duels [only works in 1v1 world]
-/ranks | Show duels ranks list [only works in 1v1 world]
+~/ranked~ | Play ranked in duels [only works in 1v1 world]
+~/ranks~ | Show duels ranks list [only works in 1v1 world]
 /rewards | Open daily rewards
 /sb toggle | Toggle [**ON/OFF**] scoreboard
 /skin | Show player skins commands
