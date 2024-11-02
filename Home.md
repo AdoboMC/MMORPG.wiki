@@ -17,6 +17,16 @@ Discover the exciting features that make AdoboMC a unique MMORPG experience:
 
 * Custom Classes 👾
 * Kill Effects Mechanics ⚔️
+* Guilds 🏰
+* RTP 🌍
+* Custom Crates with unique rewards 🎁
+* Daily Rewards 🎉
+* Leveling System 📈
+* Custom Bosses 🐲
+* Custom Cinematic Storylines 🎬
+* Quests 🗺️
+* Custom Sounds and Music 🎵
+* And more to come in the future! 🚀
 
 ## Server Commands
 
@@ -29,7 +39,7 @@ Navigate through the server commands to enhance your gaming experience:
 Learn about the in-game economy system and market features:
 
 * [Marketplace](https://github.com/AdoboMC/MMORPG/wiki/Currency-and-Tokens#rpg-marketplace) 💰
-* [Currency and Tokens](https://github.com/AdoboMC/MMORPG/wiki/Currency-and-Tokens) 🟡
+* [Currency and Tokens](https://github.com/AdoboMC/MMORPG/wiki/Currency-and-Tokens) 🪙
 
 ## Support and Community
 
