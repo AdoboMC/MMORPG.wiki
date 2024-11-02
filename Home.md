@@ -1,6 +1,6 @@
-# Welcome to the AdoboMC - MMORPG Wiki!
+# Welcome to the AdoboMC - MMORPG Wiki! 🎃
 
-AdoboMC is a cutting-edge Minecraft MMORPG server featuring high-quality premium plugins, custom models, captivating animated classes, and thrilling skill mechanics.
+AdoboMC is a groundbreaking Minecraft MMORPG-Survival server. Immerse yourself in a realm of high-quality premium plugins, custom models, captivating animated classes, and thrilling skill mechanics. 🧙‍♂️
 
 ## Getting Started
 
@@ -15,25 +15,25 @@ Explore the essential aspects of AdoboMC:
 
 Discover the exciting features that make AdoboMC a unique MMORPG experience:
 
-* Custom Classes
-* Kill Effects Mechanics
+* Custom Classes 👾
+* Kill Effects Mechanics ⚔️
 
 ## Server Commands
 
 Navigate through the server commands to enhance your gaming experience:
 
-* [Ranks Commands](https://github.com/AdoboMC/MMORPG/wiki/Ranks-Commands)
+* [Ranks Commands](https://github.com/AdoboMC/MMORPG/wiki/Ranks-Commands) 🏆
 
 ## Server Economy
 
 Learn about the in-game economy system and market features:
 
-* [Marketplace](https://github.com/AdoboMC/MMORPG/wiki/Currency-and-Tokens#rpg-marketplace)
-* [Currency and Tokens](https://github.com/AdoboMC/MMORPG/wiki/Currency-and-Tokens)
+* [Marketplace](https://github.com/AdoboMC/MMORPG/wiki/Currency-and-Tokens#rpg-marketplace) 💰
+* [Currency and Tokens](https://github.com/AdoboMC/MMORPG/wiki/Currency-and-Tokens) 🟡
 
 ## Support and Community
 
 Connect with the AdoboMC community and seek assistance:
 
-* [Support](https://discord.com/channels/1127488485482303538/1130188535740235838)
-* [Community Guidelines](https://github.com)
+* [Support](https://discord.com/channels/1127488485482303538/1130188535740235838) 📞
+* [Community Guidelines](https://github.com) 📜
