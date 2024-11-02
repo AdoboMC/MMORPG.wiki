@@ -32,7 +32,7 @@ Discover the exciting features that make AdoboMC a unique MMORPG experience:
 
 Navigate through the server commands to enhance your gaming experience:
 
-* [Ranks Commands](https://github.com/AdoboMC/MMORPG/wiki/Ranks-Commands) 🏆
+* [Member Commands](https://github.com/AdoboMC/MMORPG/wiki/MMORPG-Player-Commands) 🏆
 
 ## Server Economy
 
@@ -45,5 +45,5 @@ Learn about the in-game economy system and market features:
 
 Connect with the AdoboMC community and seek assistance:
 
-* [Support](https://discord.com/channels/1127488485482303538/1130188535740235838) 📞
-* [Community Guidelines](https://github.com) 📜
+* [Support](https://discord.com/channels/1127488485482303538/1300429483806953535) 📞
+* [Community Rules & Guidelines](https://discord.com/channels/1127488485482303538/1300478613153517638/1300600694746779820) 📜
