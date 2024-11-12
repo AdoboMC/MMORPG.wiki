@@ -1,136 +1,128 @@
-# MMORPG PLAYER COMMANDS 🎃👻
+# ❄️ MMORPG Winter Festival Commands Guide ❄️
 
-### General Commands
-| Command             | Description                                                             |
-|---------------------|-------------------------------------------------------------------------|
-| /register           | Register a new account.                                                 |
-| /login <password>   | Log in to your existing account.                                        |
-| /changepassword     | Change your account password.                                           |
+<div align="center">
+  
+![AdoboMC Winter Banner](path/to/banner-image.png)
 
-### Additional Commands
-| Command                         | Description                                                             |
-|---------------------------------|-------------------------------------------------------------------------|
-| /afk                            | Set yourself as AFK                                                     |
-| /achievement                    | Access achievements                                                     |
-| /achievements                   | Open server player achievements lists                                    |
-| /audio                          | Open server third-party audio [listen to server music in-game]           |
-| /attributes                     | Access attributes                                                       |
-| /att                            | Alias for /attributes                                                   |
-| /bal                            | Check your balance                                                      |
-| /buy                            | Purchase items or ranks                                                  |
-| /codex                          | View your server discoveries achievements                                |
-| /cosmetic                       | Access cosmetic commands                                                |
-| /cosmetics                      | Alias for /cosmetic                                                     |
-| /discord                        | Show the Discord invitation link                                        |
-| /esethome [*]                   | Set your home location                                                  |
-| /ehome                          | Go to your home location                                                |
-| /edelhome [*]                   | Delete a set home                                                       |
-| /help                           | Show this help menu                                                     |
-| /helpop                         | Request help from an operator                                           |
-| /guild                          | Alias for /guilds                                                       |
-| /guilds                         | Access guild commands                                                   |
-| /gravity                        | Enable Chopping Tree animation                                          |
-| /lay                            | Lay on a block                                                          |
-| /l                              | Alias for /login                                                        |
-| /msg [*]                        | Send a message to a player                                              |
-| /marketplace                    | Sell your own items in the marketplace while being AFK                  |
-| /mcmmo                          | Classic MCMMO commands                                                  |
-| /mcmmogui                       | Open McMMO GUI                                                          |
-| /money                          | Access money commands                                                   |
-| /party                          | Access party commands                                                   |
-| /pets                           | Open Pets GUI                                                           |
-| /pmoney take                    | Convert balance to papermoney/adobomoney/adobocash                      |
-| /profile                        | View your character profile                                             |
-| /pv [number]                    | Open the player vaults, a virtual storage for players                    |
-| /pvpmode                        | Toggle [**ON/OFF**] PvP                                                 |
-| /quests                         | Open quests inventory                                                   |
-| /questsTitle                    | Access quests title commands                                            |
-| /r [*]                          | Reply to a message                                                      |
-| /report                         | Report a player                                                         |
-| /sit                            | Sit down                                                                |
-| /sb toggle                      | Toggle [**ON/OFF**] scoreboard                                          |
-| /skin                           | Show player skins commands                                              |
-| /skins                          | Alias for /skin                                                         |
-| /skills                         | Access skills commands                                                  |
-| /stats                          | View your stats                                                         |
-| /survey                         | Access survey commands                                                  |
-| /surveys                        | Alias for /survey                                                       |
-| /token                          | Access token commands                                                   |
-| /tokens                         | Manage tokens                                                           |
-| /tokens send                    | Send tokens to another player                                           |
-| /vote                           | Earn store tokens and crate keys for voting                             |
+[![Discord](https://img.shields.io/discord/YOUR_DISCORD_ID?color=7289da&label=Join%20Community&logo=discord&style=for-the-badge)](https://discord.gg/FvYmaAwdHt)
+[![Website](https://img.shields.io/website?label=AdoboMC&style=for-the-badge&url=https://shop.adobomc.com)](https://shop.adobomc.com)
 
-### Guild Commands
-#### Ally Commands
-| Command                         | Description                                                             |
-|---------------------------------|-------------------------------------------------------------------------|
-| /guild ally accept <guild>      | Accept an ally invite from another guild if one is pending               |
-| /guild ally add <guild>         | Send an ally request to another guild                                    |
-| /guild ally decline <guild>     | Decline an incoming ally invite from another guild                       |
-| /guild ally list                | List all the allies of your guild                                        |
-| /guild ally remove <guild>      | Remove any of your current allies                                        |
+</div>
 
-#### Bank Commands
-| Command                         | Description                                                             |
-|---------------------------------|-------------------------------------------------------------------------|
-| /guild bank balance             | Check the current balance of your guild bank                            |
-| /guild bank deposit <amount>    | Deposit money from your balance into your guild bank                    |
-| /guild bank withdraw <amount>   | Withdraw money from your guild bank to your personal balance            |
+## 📜 Table of Contents
+- [Essential Commands](#essential-commands)
+- [Adventure Commands](#adventure-commands)
+- [Guild Hall Commands](#guild-hall-commands)
+  - [Ally System](#ally-system)
+  - [Treasury](#treasury)
+  - [Territory](#territory)
+  - [Membership](#membership)
+  - [Guild Facilities](#guild-facilities)
 
-#### Claim Commands
-| Command                         | Description                                                             |
-|---------------------------------|-------------------------------------------------------------------------|
-| /guild claim                    | Create a guild claim surrounding you                                     |
-| /guild unclaim                  | Get rid of your current guild claim                                      |
+## ⚔️ Essential Commands
 
-#### Code Commands
-| Command                         | Description                                                             |
-|---------------------------------|-------------------------------------------------------------------------|
-| /guild code create [uses]       | Create an invite code for your guild that can be used by anyone          |
-| /guild code delete <code>       | Remove an invite code from your guild                                    |
-| /guild code info <code>         | Retrieve specific information about a guild code                         |
-| /guild code list                | List all your current guild codes                                        |
-| /guild code redeem <code>       | Redeem an invite code                                                    |
+| Command | Description | Winter Bonus |
+|---------|-------------|--------------|
+| `/register` | Create your adventurer's account | _Receive a Festive Welcome Gift!_ |
+| `/login <password>` | Enter the winter realm | _Daily Winter Login Rewards_ |
+| `/changepassword` | Secure your winter journey | _+5 Frost Protection_ |
 
-#### GUI Commands
-| Command                         | Description                                                             |
-|---------------------------------|-------------------------------------------------------------------------|
-| /guild buff                     | Opens the guild buff GUI                                                 |
-| /guild list                     | Opens the guild list GUI                                                 |
-| /guild members                  | Opens the member list GUI                                                |
-| /guild vault                    | Opens a guild vault GUI                                                  |
-| /guild info                     | Opens up the guild info GUI                                              |
+## 🎄 Adventure Commands
 
-#### Homes Commands
-| Command                         | Description                                                             |
-|---------------------------------|-------------------------------------------------------------------------|
-| /guild delhome                  | Delete your guild home                                                   |
-| /guild home                     | Teleport to your guild home                                              |
-| /guild sethome                  | Set your guild home to your current location                             |
+<details>
+<summary>Click to expand Adventure Commands</summary>
 
-#### Member Commands
-| Command                         | Description                                                             |
-|---------------------------------|-------------------------------------------------------------------------|
-| /guild accept <name>            | Accept a guild invite from a guild                                       |
-| /guild check                    | Check to see if a user has any pending guild invites                     |
-| /guild decline <name>           | Decline a pending guild invite from a guild                              |
-| /guild demote <player>          | Demote a player in your guild                                            |
-| /guild invite <player>          | Invite a player to your guild                                            |
-| /guild language <language>      | Set the plugin language to your choosing                                 |
-| /guild leave                    | Leave your current guild                                                 |
-| /guild promote <player>         | Promote a player in your guild                                           |
+| Command | Description | Seasonal Effect |
+|---------|-------------|-----------------|
+| `/afk` | Take a break by the fireplace | _Cozy Warmth Buff_ |
+| `/achievement` | View your winter achievements | _Seasonal Collections_ |
+| `/audio` | Listen to winter melodies | _Holiday Music Pack_ |
+| `/attributes` | Check character traits | _Frost Resistance_ |
+| `/bal` | Check your gift sack | _Holiday Bonus Active_ |
+| `/buy` | Visit the Winter Market | _Special Holiday Items_ |
+| `/codex` | Browse winter discoveries | _Snow Globe Collection_ |
+| `/cosmetic` | Access festive appearances | _Winter Outfits_ |
+| `/discord` | Join the winter community | _Seasonal Events_ |
+| `/esethome` | Mark your winter shelter | _Cozy Bonus_ |
+| `/marketplace` | Trade holiday items | _Festive Merchant Bonus_ |
+| `/pets` | Manage winter companions | _Holiday Pet Skins_ |
+| `/profile` | View winter achievements | _Seasonal Stats_ |
+| `/quests` | Accept winter missions | _Holiday Rewards_ |
 
-#### MOTD Commands
-| Command                         | Description                                                             |
-|---------------------------------|-------------------------------------------------------------------------|
-| /guild motd                     | View your guild's MOTD                                                   |
-| /guild motd set <motd>          | Set the MOTD of your guild                                               |
-| /guild motd remove              | Remove the MOTD of your guild                                            |
+</details>
 
-#### Misc Commands
-| Command                         | Description                                                             |
-|---------------------------------|-------------------------------------------------------------------------|
-| /guild chat                     | Toggle the guild chat                                                    |
-| /guild request <guild>          | Send a request to join a guild                                           |
+## ⛄ Guild Hall Commands
 
-These commands will help you navigate and make the most of your time on **AdoboMC**! Happy adventuring! 🎃👻🧙‍♂️
+### 🤝 Ally System
+<details>
+<summary>Expand Ally Commands</summary>
+
+| Command | Description |
+|---------|-------------|
+| `/guild ally accept <guild>` | Welcome a new winter ally |
+| `/guild ally add <guild>` | Propose a festive alliance |
+| `/guild ally list` | View your winter companions |
+| `/guild ally remove <guild>` | Part ways with allies |
+
+</details>
+
+### 💰 Treasury
+<details>
+<summary>Expand Treasury Commands</summary>
+
+| Command | Description |
+|---------|-------------|
+| `/guild bank balance` | Check holiday savings |
+| `/guild bank deposit <amount>` | Store winter treasures |
+| `/guild bank withdraw <amount>` | Access guild resources |
+
+</details>
+
+### 🏰 Territory
+<details>
+<summary>Expand Territory Commands</summary>
+
+| Command | Description |
+|---------|-------------|
+| `/guild claim` | Establish winter territory |
+| `/guild unclaim` | Release claimed lands |
+
+</details>
+
+### 📜 Membership
+<details>
+<summary>Expand Member Commands</summary>
+
+| Command | Description |
+|---------|-------------|
+| `/guild invite <player>` | Invite winter warriors |
+| `/guild promote <player>` | Honor worthy members |
+| `/guild demote <player>` | Adjust member ranks |
+| `/guild leave` | Depart from guild |
+
+</details>
+
+### 🎁 Guild Facilities
+<details>
+<summary>Expand Facility Commands</summary>
+
+| Command | Description |
+|---------|-------------|
+| `/guild buff` | Access winter enchantments |
+| `/guild vault` | Open guild treasury |
+| `/guild home` | Return to guild hall |
+| `/guild sethome` | Establish guild sanctuary |
+
+</details>
+
+---
+
+<div align="center">
+
+## 🎅 Happy Winter Adventures! 🎄
+
+Join our [Discord](https://discord.gg/FvYmaAwdHt) for seasonal events and updates!
+
+</div>
+
+> **Note:** All commands are enhanced with winter bonuses during the festival season! ❄️
